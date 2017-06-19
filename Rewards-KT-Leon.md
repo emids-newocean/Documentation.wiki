@@ -1,1 +1,1 @@
-Process Rewards for single user.
+Process Rewards for single user. Challenge.
