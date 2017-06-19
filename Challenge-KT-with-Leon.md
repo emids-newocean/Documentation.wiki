@@ -30,31 +30,31 @@ T_Challenge – This is the table that gets the challenge record when we add a n
 Status – 1 means active, 0 means inactive.
 NOTE - Phase column gets updated based on the dates(market, start, enrollment, Active etc.). the default values and the meaning of Phase is provided below for your understanding –
 
---public enum ChallengePhase
---{
-    --    Inactive = 0,
-    --    Marketing = 1,
-    --    Enrollment = 2,
-    --    Active = 3,
-    --    Complete = 4,
-    --    Final = 5,
-    --    Canceled = 6
---}
+public enum ChallengePhase
+{
+    Inactive = 0,
+    Marketing = 1,
+    Enrollment = 2,
+    Active = 3,
+    Complete = 4,
+    Final = 5,
+    Canceled = 6
+}
 
 Find the challenge you configured above in the Admin Portal.
 Update the dates using Leon's query below –
 
---UPDATE T_Challenge 
---SET StartDt = DateAdd(day,-22,StartDt),
---MarketingStartDt = DateAdd(day,-22,MarketingStartDt),
---MarketingEndDt = DateAdd(day,-22,MarketingEndDt),
---EnrollmentStartDt = DateAdd(day,-22,EnrollmentStartDt),
---EnrollmentEndDt = DateAdd(day,-22,EnrollmentEndDt),
---EndDt = DateAdd(day,-22,EndDt),
---TrackingGracePeriodStartDt = DateAdd(day,-22,TrackingGracePeriodStartDt),
---TrackingGracePeriodEndDt = DateAdd(day,-22,TrackingGracePeriodEndDt),
---FinalRankingDt = DateAdd(day,-22,FinalRankingDt)
---where challengeId in (578150)
+UPDATE T_Challenge 
+SET StartDt = DateAdd(day,-22,StartDt),
+MarketingStartDt = DateAdd(day,-22,MarketingStartDt),
+MarketingEndDt = DateAdd(day,-22,MarketingEndDt),
+EnrollmentStartDt = DateAdd(day,-22,EnrollmentStartDt),
+EnrollmentEndDt = DateAdd(day,-22,EnrollmentEndDt),
+EndDt = DateAdd(day,-22,EndDt),
+TrackingGracePeriodStartDt = DateAdd(day,-22,TrackingGracePeriodStartDt),
+TrackingGracePeriodEndDt = DateAdd(day,-22,TrackingGracePeriodEndDt),
+FinalRankingDt = DateAdd(day,-22,FinalRankingDt)
+where challengeId in (578150)
 
 
 Run Decisions flow - 
